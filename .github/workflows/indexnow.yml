@@ -1,0 +1,35 @@
+name: IndexNow (Bing / Yahoo)
+on:
+  push:
+    branches: [main]
+    paths: ['**.html', 'sitemap.xml']
+  workflow_dispatch:
+    inputs:
+      all:
+        description: 'Soumettre toutes les URL du sitemap'
+        type: boolean
+        default: true
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Attendre la mise en ligne GitHub Pages
+        run: sleep 90
+      - name: Envoyer les URL à IndexNow
+        env:
+          KEY: b1b5bbd5619d111ea229fa333fa4b9b6
+          HOST: stratimoconstruction.com
+          ALL: ${{ github.event_name == 'workflow_dispatch' && inputs.all }}
+        run: |
+          if [ "$ALL" = "true" ]; then
+            URLS=$(grep -o '<loc>[^<]*</loc>' sitemap.xml | sed 's/<\/\?loc>//g')
+          else
+            URLS=$(git diff --name-only HEAD~1 HEAD -- '*.html' | grep -v '^\.' | sed -e 's#index\.html$##' -e "s#^#https://$HOST/#")
+          fi
+          [ -z "$URLS" ] && { echo "Aucune URL"; exit 0; }
+          echo "$URLS"
+          JSON=$(printf '%s\n' $URLS | python3 -c "import sys,json,os;print(json.dumps({'host':os.environ['HOST'],'key':os.environ['KEY'],'keyLocation':'https://'+os.environ['HOST']+'/'+os.environ['KEY']+'.txt','urlList':[l.strip() for l in sys.stdin if l.strip()]}))")
+          curl -s -w '\nHTTP %{http_code}\n' -X POST https://api.indexnow.org/indexnow -H 'Content-Type: application/json; charset=utf-8' -d "$JSON"
