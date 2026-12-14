@@ -2,12 +2,12 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://stratimoconstruction.com/</loc>
-    <lastmod>2026-10-07</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://stratimoconstruction.com/entrepreneur-general/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -27,7 +27,7 @@
   </url>
   <url>
     <loc>https://stratimoconstruction.com/drain-francais/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -81,22 +81,22 @@
   </url>
   <url>
     <loc>https://stratimoconstruction.com/drain-francais-laval/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://stratimoconstruction.com/drain-francais-montreal/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://stratimoconstruction.com/fondation-westmount/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://stratimoconstruction.com/blogue/prix-drain-francais/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -169,6 +169,11 @@
     <lastmod>2026-12-03</lastmod>
     <priority>0.7</priority>
   </url>
+<url>
+    <loc>https://stratimoconstruction.com/en/general-contractor-westmount/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.7</priority>
+  </url>
   <url>
     <loc>https://stratimoconstruction.com/impermeabilisation-fondation/</loc>
     <lastmod>2026-12-07</lastmod>
@@ -186,17 +191,17 @@
   </url>
   <url>
     <loc>https://stratimoconstruction.com/entrepreneur-general-westmount/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://stratimoconstruction.com/entrepreneur-general-laval/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://stratimoconstruction.com/entrepreneur-general-rive-nord/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
 </urlset>
