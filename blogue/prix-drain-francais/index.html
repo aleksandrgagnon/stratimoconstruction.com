@@ -38,6 +38,19 @@ a:hover{opacity:.85}
 input,select,textarea{font:inherit}
 summary{cursor:pointer}
 img{max-width:100%}
+
+/* Barre d'action mobile et bandeau d'avis */
+.mcta{display:none}
+@media (max-width:899px){
+.mcta{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:999;box-shadow:0 -2px 12px rgba(0,0,0,.18);padding-bottom:env(safe-area-inset-bottom);background:#253550}
+.mcta a{display:flex;align-items:center;justify-content:center;gap:8px;min-height:56px;font-family:'IBM Plex Sans',sans-serif;font-weight:600;font-size:16px;text-decoration:none}
+.mcta .mcta-call{background:#FFFFFF;color:#253550}
+.mcta .mcta-quote{background:#253550;color:#FFFFFF}
+body{padding-bottom:calc(56px + env(safe-area-inset-bottom))}
+}
+.gbadge{display:inline-flex;align-items:center;gap:10px;margin-top:24px;color:#FFFFFF;font-size:15px;text-decoration:none}
+.gbadge .stars{color:#F5B301;letter-spacing:2px;font-size:18px}
+.gbadge u{text-decoration:underline;text-underline-offset:3px}
 </style>
 </head>
 <body>
@@ -91,6 +104,7 @@ Guide — Prix et soumission
 </a>
 <a href="tel:+15144333280" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 28px; border: 1px solid rgba(255,255,255,0.35); color: #FFFFFF; font-weight: 500; font-size: 16px">Appeler le (514) 433-3280</a>
 </div>
+<a class="gbadge" href="https://www.google.com/maps?cid=4528833887471074911" target="_blank" rel="noopener"><span class="stars" aria-hidden="true">★★★★★</span><span><strong>5,0</strong> · <u>52 avis Google</u></span></a>
 </div>
 
 </div>
@@ -109,6 +123,8 @@ Guide — Prix et soumission
 <p style="margin: 0; font-size: 18px; color: #3A4558">Un drain français se calcule au pied linéaire, c'est-à-dire à la longueur de fondation à dégager. Le prix comprend l'excavation jusqu'à la semelle, le nouveau drain dans la pierre nette et la membrane géotextile, puis le remblai et le nivellement. Voici ce que donne la fourchette de 100 à 300&nbsp;$ le pied pour des cas courants :</p>
 <div style="overflow-x: auto; margin: 4px 0"><table style="width: 100%; border-collapse: collapse; background: #FFFFFF; border: 1px solid #D5D7DA"><thead><tr><th style="text-align: left; padding: 14px 16px; font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #565C66; border-bottom: 2px solid #253550">Travaux</th><th style="text-align: left; padding: 14px 16px; font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #565C66; border-bottom: 2px solid #253550">Longueur</th><th style="text-align: left; padding: 14px 16px; font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #565C66; border-bottom: 2px solid #253550">Prix estimé, avant taxes</th></tr></thead><tbody><tr><td style="padding: 14px 16px; border-bottom: 1px solid #D5D7DA; font-size: 17px; color: #3A4558">Un seul côté de la maison</td><td style="padding: 14px 16px; border-bottom: 1px solid #D5D7DA; font-size: 17px; color: #3A4558; font-variant-numeric: tabular-nums; white-space: nowrap; font-weight: 600; color: #253550">≈ 35 pi</td><td style="padding: 14px 16px; border-bottom: 1px solid #D5D7DA; font-size: 17px; color: #3A4558; font-variant-numeric: tabular-nums; white-space: nowrap; font-weight: 600; color: #253550">3&nbsp;500 à 10&nbsp;500&nbsp;$</td></tr><tr><td style="padding: 14px 16px; border-bottom: 1px solid #D5D7DA; font-size: 17px; color: #3A4558">Deux côtés</td><td style="padding: 14px 16px; border-bottom: 1px solid #D5D7DA; font-size: 17px; color: #3A4558; font-variant-numeric: tabular-nums; white-space: nowrap; font-weight: 600; color: #253550">≈ 70 pi</td><td style="padding: 14px 16px; border-bottom: 1px solid #D5D7DA; font-size: 17px; color: #3A4558; font-variant-numeric: tabular-nums; white-space: nowrap; font-weight: 600; color: #253550">7&nbsp;000 à 21&nbsp;000&nbsp;$</td></tr><tr><td style="padding: 14px 16px; border-bottom: 1px solid #D5D7DA; font-size: 17px; color: #3A4558">Tout le périmètre d'un bungalow</td><td style="padding: 14px 16px; border-bottom: 1px solid #D5D7DA; font-size: 17px; color: #3A4558; font-variant-numeric: tabular-nums; white-space: nowrap; font-weight: 600; color: #253550">≈ 140 pi</td><td style="padding: 14px 16px; border-bottom: 1px solid #D5D7DA; font-size: 17px; color: #3A4558; font-variant-numeric: tabular-nums; white-space: nowrap; font-weight: 600; color: #253550">14&nbsp;000 à 42&nbsp;000&nbsp;$</td></tr></tbody></table></div>
 <p style="margin: 0; font-size: 18px; color: #3A4558">Ce sont des estimations pour vous donner un ordre de grandeur. Le prix exact se fixe après une visite, parce qu'il dépend surtout de ce qu'on trouve autour de votre maison.</p>
+
+<div data-cta="article" style="margin: 12px 0; padding: 24px; background: #253550; color: #FFFFFF; display: flex; flex-direction: column; gap: 12px"><p style="margin: 0; font-family: 'Archivo', sans-serif; font-stretch: 108%; font-weight: 700; font-size: 22px; line-height: 1.2">Pas sûr que le drain soit en cause?</p><p style="margin: 0; color: #D9DDE3; line-height: 1.5">Commencez par une inspection par caméra à 350 $. Vous saurez si le drain doit être remplacé, sur un côté ou sur tout le périmètre.</p><div style="display: flex; flex-wrap: wrap; gap: 12px"><a href="#contact" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; background: #FFFFFF; color: #253550; font-weight: 600; text-decoration: none">Réserver une inspection caméra</a><a href="tel:+15144333280" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border: 1px solid rgba(255,255,255,0.35); color: #FFFFFF; font-weight: 500; text-decoration: none">Appeler le (514) 433-3280</a></div></div>
 <h2 style="margin: 24px 0 0; font-family: 'Archivo', sans-serif; font-stretch: 108%; font-weight: 800; font-size: 34px; line-height: 1.1">Ce qui est inclus, et ce qui ne l'est pas</h2>
 <p style="margin: 0; font-size: 18px; color: #3A4558">Dans une soumission Stratimo, le prix au pied linéaire comprend :</p>
 <ul style="margin: 0; padding-left: 24px; display: flex; flex-direction: column; gap: 10px; font-size: 18px; color: #3A4558"><li>l'excavation jusqu'à la semelle de la fondation ;</li>
@@ -156,6 +172,8 @@ Guide — Prix et soumission
 <p style="margin: 0; font-size: 18px; color: #3A4558">Le remplacement demande une excavation, donc un sol non gelé : on le fait du printemps à l'automne. Les calendriers se remplissent vite après la fonte des neiges. Faire l'inspection et la soumission pendant l'hiver permet de réserver une date tôt au printemps. Les détails des travaux sont sur notre page <a href="../../drain-francais/" style="text-decoration: underline">remplacement de drain français</a>. Nous faisons aussi le <a href="../../drain-francais-montreal/" style="text-decoration: underline">drain français à Montréal</a> et le <a href="../../drain-francais-laval/" style="text-decoration: underline">drain français à Laval</a>.</p>
 <h2 style="margin: 24px 0 0; font-family: 'Archivo', sans-serif; font-stretch: 108%; font-weight: 800; font-size: 34px; line-height: 1.1">En résumé</h2>
 <p style="margin: 0; font-size: 18px; color: #3A4558">Comptez 100 à 300&nbsp;$ le pied linéaire, selon la membrane, l'accès, le sol et les fissures. Commencez par une inspection par caméra à 350&nbsp;$ pour confirmer que le drain est bien en cause. Et comparez les soumissions sur les mêmes travaux, pas seulement sur le prix final.</p>
+
+<div data-cta="article" style="margin: 12px 0; padding: 24px; background: #253550; color: #FFFFFF; display: flex; flex-direction: column; gap: 12px"><p style="margin: 0; font-family: 'Archivo', sans-serif; font-stretch: 108%; font-weight: 700; font-size: 22px; line-height: 1.2">Parlons de votre situation</p><p style="margin: 0; color: #D9DDE3; line-height: 1.5">Décrivez-nous le problème : on vous rappelle le jour même et la soumission est gratuite, sans engagement.</p><div style="display: flex; flex-wrap: wrap; gap: 12px"><a href="#contact" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; background: #FFFFFF; color: #253550; font-weight: 600; text-decoration: none">Demander une soumission gratuite</a><a href="tel:+15144333280" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border: 1px solid rgba(255,255,255,0.35); color: #FFFFFF; font-weight: 500; text-decoration: none">Appeler le (514) 433-3280</a></div></div>
 </article>
 </div>
 </section>
@@ -287,12 +305,16 @@ Guide — Prix et soumission
 </div>
 <div style="display: flex; flex-direction: column; gap: 8px">
 <label for="bdrain-tel" style="font-size: 14px; font-weight: 600">Téléphone</label>
-<input id="bdrain-tel" name="telephone" type="tel" autocomplete="tel" style="min-height: 48px; padding: 0 14px; border: 1px solid #ADAFB1; background: #FFFFFF; box-sizing: border-box">
+<input id="bdrain-tel" name="telephone" type="tel" required autocomplete="tel" style="min-height: 48px; padding: 0 14px; border: 1px solid #ADAFB1; background: #FFFFFF; box-sizing: border-box">
 </div>
 </div>
 <div style="display: flex; flex-direction: column; gap: 8px">
-<label for="bdrain-courriel" style="font-size: 14px; font-weight: 600">Courriel</label>
-<input id="bdrain-courriel" name="email" type="email" required autocomplete="email" style="min-height: 48px; padding: 0 14px; border: 1px solid #ADAFB1; background: #FFFFFF; box-sizing: border-box">
+<label for="bdrain-ville" style="font-size: 14px; font-weight: 600">Ville du projet</label>
+<input id="bdrain-ville" name="ville" type="text" autocomplete="address-level2" style="min-height: 48px; padding: 0 14px; border: 1px solid #ADAFB1; background: #FFFFFF; box-sizing: border-box">
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<label for="bdrain-courriel" style="font-size: 14px; font-weight: 600">Courriel <span style="font-weight: 400; color: #55595E">(facultatif)</span></label>
+<input id="bdrain-courriel" name="email" type="email" autocomplete="email" style="min-height: 48px; padding: 0 14px; border: 1px solid #ADAFB1; background: #FFFFFF; box-sizing: border-box">
 </div>
 <div style="display: flex; flex-direction: column; gap: 8px">
 <label for="bdrain-type" style="font-size: 14px; font-weight: 600">Type de projet</label>
@@ -319,14 +341,15 @@ Guide — Prix et soumission
 <label for="bdrain-details" style="font-size: 14px; font-weight: 600">Détails du projet</label>
 <textarea id="bdrain-details" name="details" rows="5" style="padding: 12px 14px; border: 1px solid #ADAFB1; background: #FFFFFF; resize: vertical; box-sizing: border-box"></textarea>
 </div>
-<button type="submit" id="btn-send" style="min-height: 52px; border: 0; background: #253550; color: #FFFFFF; font-family: 'IBM Plex Sans', sans-serif; font-weight: 600; font-size: 16px; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; gap: 10px">Envoyer la demande
+<button type="submit" id="btn-send" style="min-height: 52px; border: 0; background: #253550; color: #FFFFFF; font-family: 'IBM Plex Sans', sans-serif; font-weight: 600; font-size: 16px; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; gap: 10px">Recevoir ma soumission gratuite
 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
 </button>
-<p style="margin: 0; font-size: 14px; color: #565C66">Nous vous répondons dans les 24 heures.</p>
+<p style="margin: 0; font-size: 14px; color: #565C66">Réponse le jour même, au plus tard dans les 24 heures. Gratuit et sans engagement.</p>
 </form>
 <div id="form-success" style="display: none; background: #F3F4F6; color: #253550; padding: clamp(28px, 4vw, 48px)">
-<p style="margin: 0 0 6px; font-family: 'Archivo', sans-serif; font-stretch: 108%; font-weight: 700; font-size: 24px">Message envoyé ✓</p>
-<p style="margin: 0; color: #565C66">Nous vous répondons dans les 24 heures.</p>
+<p style="margin: 0 0 6px; font-family: 'Archivo', sans-serif; font-stretch: 108%; font-weight: 700; font-size: 24px">Demande reçue ✓</p>
+<p style="margin: 0 0 14px; color: #565C66">Merci! Voici la suite :</p>
+<ol style="margin: 0 0 14px; padding-left: 20px; color: #3A4558; line-height: 1.6"><li>On vous rappelle le jour même, au plus tard dans les 24 heures.</li><li>On fixe une visite pour évaluer les travaux sur place.</li><li>Vous recevez une soumission écrite et détaillée, sans engagement.</li></ol><p style="margin: 0; color: #565C66">Pour aller plus vite, envoyez des photos à <a href="mailto:infostratimo@gmail.com" style="color: #253550">infostratimo@gmail.com</a> en indiquant votre nom.</p>
 </div>
 </div>
 </section>
@@ -446,5 +469,8 @@ n.querySelectorAll(".nav-links a").forEach(function(a){a.addEventListener("click
 /* Suivi des conversions : clics sur le téléphone et demandes de soumission */
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="tel:"]');if(a&&typeof gtag==='function'){gtag('event','click_to_call',{page_location:location.href,link_text:(a.textContent||'').trim()});}});
 </script>
+
+<!-- Barre d'action mobile -->
+<div class="mcta"><a class="mcta-call" href="tel:+15144333280"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.5 2.7.6a2 2 0 0 1 1.7 2z"/></svg>Appeler</a><a class="mcta-quote" href="#contact">Soumission gratuite</a></div>
 </body>
 </html>
